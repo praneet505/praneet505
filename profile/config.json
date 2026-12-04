@@ -1,0 +1,178 @@
+{
+  "_comment": "Updated with Praneet Naik's details. Competitive programming stats and LinkedIn URL remain [Sample] placeholders until provided.",
+  "username": "praneet505",
+  "display_name": "Praneet Naik",
+  "status_text": "Fresher & Freelancer",
+  "roles": [
+    "Fresher & Freelancer",
+    "Python & Web Developer",
+    "AI & Software Developer",
+    "CS Diploma + CSE Builder"
+  ],
+  "location": "Kumta, Karnataka, India",
+  "college": "CS Diploma (SDM Polytechnic Ujire) · CSE (Shri Devi Institute of Technology)",
+  "learning": "Python, Web Development, AI & Software Development",
+  "header_orbit_icons": [
+    "python",
+    "html5",
+    "css",
+    "javascript",
+    "kotlin",
+    "linux",
+    "git",
+    "github"
+  ],
+  "chat": {
+    "header_name": "Praneet Naik (@praneet505)",
+    "header_status": "online · usually replies in a commit",
+    "messages": [
+      { "side": "left",  "text": "Hey Praneet! Tell me a bit about yourself." },
+      { "side": "right", "text": "I'm Praneet Naik — CS Diploma + CSE, fresher & freelancer!" },
+      { "side": "left",  "text": "Where did you study and where are you from?" },
+      { "side": "right", "text": "Kumta, Karnataka · SDM Polytechnic Ujire & Shri Devi Inst. of Tech" },
+      { "side": "left",  "text": "What skills and areas are you focusing on?" },
+      { "side": "right", "text": "Python, HTML, CSS, JavaScript, Web Dev, AI & Software Dev" },
+      { "side": "left",  "text": "What projects have you been building?" },
+      { "side": "right", "text": "Hydra AI, H-OS, Exam Prep, Child Nutrition, Gym & Browser!" }
+    ]
+  },
+  "tech_rings": [
+    {
+      "title": "CORE SKILLS & LANGUAGES",
+      "color": "#FF8A3D",
+      "items": [
+        "python", "html5", "css", "javascript",
+        "typescript", "cplusplus", "c", "kotlin",
+        "go", "rust", "gnubash", "graphql"
+      ]
+    },
+    {
+      "title": "FRAMEWORKS & AI",
+      "color": "#FFD45C",
+      "items": [
+        "react", "nextdotjs", "nodedotjs", "express",
+        "fastapi", "django", "flask", "tailwindcss",
+        "vite", "pytorch", "tensorflow", "scikitlearn"
+      ]
+    },
+    {
+      "title": "DATA, CLOUD & TOOLS",
+      "color": "#8FD694",
+      "items": [
+        "postgresql", "mongodb", "redis", "sqlite",
+        "prisma", "supabase", "docker", "kubernetes",
+        "git", "github", "githubactions", "linux"
+      ]
+    }
+  ],
+  "competitive_programming": [
+    {
+      "id": "leetcode",
+      "platform": "LeetCode",
+      "icon": "leetcode",
+      "bg": "#FF8A3D",
+      "url": "https://leetcode.com/u/praneet505/",
+      "handle": "@praneet505 [Sample]",
+      "headline": "150 Solved",
+      "subline": "Sample data · Easy 70 / Med 65 / Hard 15",
+      "metric_label": "CONTEST RATING",
+      "metric_value": "1620 [Sample]",
+      "progress": 0.65,
+      "is_sample": true
+    },
+    {
+      "id": "codechef",
+      "platform": "CodeChef",
+      "icon": "codechef",
+      "bg": "#FF9EB1",
+      "url": "https://www.codechef.com/users/praneet505",
+      "handle": "@praneet505 [Sample]",
+      "headline": "3 Star · 1640",
+      "subline": "Sample data · Div 2 Rated Contests",
+      "metric_label": "PROBLEMS SOLVED",
+      "metric_value": "95 [Sample]",
+      "progress": 0.58,
+      "is_sample": true
+    },
+    {
+      "id": "geeksforgeeks",
+      "platform": "GeeksforGeeks",
+      "icon": "geeksforgeeks",
+      "bg": "#8FD694",
+      "url": "https://www.geeksforgeeks.org/user/praneet505/",
+      "handle": "@praneet505 [Sample]",
+      "headline": "110 Problems",
+      "subline": "Sample data · Coding Score 380",
+      "metric_label": "INSTITUTE RANK",
+      "metric_value": "#42 [Sample]",
+      "progress": 0.62,
+      "is_sample": true
+    },
+    {
+      "id": "hackerrank",
+      "platform": "HackerRank",
+      "icon": "hackerrank",
+      "bg": "#FFD45C",
+      "url": "https://www.hackerrank.com/profile/praneet505",
+      "handle": "@praneet505 [Sample]",
+      "headline": "5 Star C++ & Py",
+      "subline": "Sample data · Gold Problem Solving",
+      "metric_label": "CERTIFICATES",
+      "metric_value": "4 [Sample]",
+      "progress": 0.75,
+      "is_sample": true
+    }
+  ],
+  "projects": [
+    {
+      "name": "Hydra AI",
+      "url": "https://github.com/praneet505",
+      "bg": "#FF8A3D",
+      "visibility": "Public",
+      "description": "Personal AI assistant designed for intelligent task automation, workflows, and daily productivity.",
+      "language": "Python",
+      "tech": ["python", "javascript", "html5", "css"],
+      "is_sample": false
+    },
+    {
+      "name": "H-OS",
+      "url": "https://github.com/praneet505",
+      "bg": "#FF9EB1",
+      "visibility": "Concept",
+      "description": "Experimental Android-based OS concept exploring custom system UX and modular mobile workflows.",
+      "language": "Kotlin",
+      "tech": ["kotlin", "linux", "git", "github"],
+      "is_sample": false
+    },
+    {
+      "name": "Exam Prep Optimizer",
+      "url": "https://github.com/praneet505",
+      "bg": "#8FD694",
+      "visibility": "Public",
+      "description": "Self Optimizing Exam Preparation System built as a Python college project for adaptive study plans.",
+      "language": "Python",
+      "tech": ["python", "html5", "css", "javascript"],
+      "is_sample": false
+    },
+    {
+      "name": "Personal Browser",
+      "url": "https://github.com/praneet505",
+      "bg": "#FFD45C",
+      "visibility": "Public",
+      "description": "Custom personal web browser built alongside Child Nutrition & Gym Management software systems.",
+      "language": "JavaScript",
+      "tech": ["javascript", "html5", "css", "python"],
+      "is_sample": false
+    }
+  ],
+  "links": [
+    { "id": "github",        "label": "GitHub",        "icon": "github",        "accent": "#FF8A3D", "url": "https://github.com/praneet505" },
+    { "id": "linkedin",      "label": "LinkedIn",      "icon": "linkedin",      "accent": "#FFD45C", "url": "https://www.linkedin.com/in/praneet505/" },
+    { "id": "email",         "label": "Email",         "icon": "gmail",         "accent": "#FF9EB1", "url": "mailto:praneetjnaik@gmail.com" },
+    { "id": "leetcode",      "label": "LeetCode",      "icon": "leetcode",      "accent": "#FF8A3D", "url": "https://leetcode.com/u/praneet505/" },
+    { "id": "codechef",      "label": "CodeChef",      "icon": "codechef",      "accent": "#FFD45C", "url": "https://www.codechef.com/users/praneet505" },
+    { "id": "geeksforgeeks", "label": "GFG",           "icon": "geeksforgeeks", "accent": "#8FD694", "url": "https://www.geeksforgeeks.org/user/praneet505/" },
+    { "id": "hackerrank",    "label": "HackerRank",    "icon": "hackerrank",    "accent": "#8FD694", "url": "https://www.hackerrank.com/profile/praneet505" }
+  ],
+  "footer_text": "Thanks for stopping by — let's build something that scales."
+}
